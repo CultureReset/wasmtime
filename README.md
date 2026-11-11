@@ -1,3 +1,14 @@
+> **CultureReset fork of [bytecodealliance/wasmtime](https://github.com/bytecodealliance/wasmtime).** A lightweight WebAssembly runtime that is fast, secure, and standards-compliant.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/bytecodealliance/wasmtime).
+>
+> The upstream README follows unchanged.
+
+---
+
 <div align="center">
   <h1><code>wasmtime</code></h1>
 
